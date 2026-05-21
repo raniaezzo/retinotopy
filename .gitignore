@@ -1,0 +1,11 @@
+data/*
+
+expfiles/*
+
+# Ignore hidden files/folders everywhere
+.*
+**/.*
+
+# Keep git-related files
+!.gitignore
+!.gitkeep
